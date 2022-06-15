@@ -1,33 +1,33 @@
 Welcome to the nasser wiki!
-![Comma3 Image](https://user-images.githubusercontent.com/37757984/127420744-89ca219c-8f8e-46d3-bccf-c1cb53b81bb1.png)
+![Comma3 Image](https://i.imgur.com/JVj5aZc.jpg)
 
-# Quick Start
-* [Installing Physical Device](../wiki/Installation-Guides)
-* [Installing openpilot Software](../wiki/Installing-openpilot)
+# بداية سريعة
+* [تركيب الجهاز](../wiki/Installation-Guides)
+* [تثبيت برنامج الأوبن بايلوت](../wiki/Installing-openpilot)
 
-## Basic information
-* [Frequently Asked Questions](../wiki/FAQ)
-* [Troubleshooting](../wiki/Troubleshooting)
-* [General Terms](../wiki/General-Terms)
-* [Comma 3](../wiki/Comma3)
+## معلومات اساسية
+* [أسئلة مكررة](../wiki/FAQ)
+* [استكشاف الأخطاء وإصلاحها](../wiki/Troubleshooting)
+* [شروط عامة](../wiki/General-Terms)
+* [كوما 3](../wiki/Comma3)
 
-# Vehicle Information
-Find out specific vehicle limitations and modifications that members of the community make to their cars for a better openpilot experience.
-## Supported Brands
-* [Honda / Acura](../wiki/Honda-Acura)
-* [Toyota / Lexus](../wiki/Toyota-Lexus)
+# معلومات السيارة
+اكتشف القيود والتعديلات الخاصة بالمركبة التي يقوم بها أعضاء المجتمع على سياراتهم للحصول على تجربة قيادة مفتوحة أفضل.
+## العلامات التجارية المدعومة
+* [هوندا / أكيورا](../wiki/Honda-Acura)
+* [تويوتا / لكزس](../wiki/Toyota-Lexus)
 
 ## Community Supported Brands
-* [Chevrolet / Buick / GMC / Cadillac](../wiki/GM)
-* [Chrysler / Jeep / Dodge](../wiki/FCA)
-* [Hyundai / Kia / Genesis](../wiki/Hyundai-Kia-Genesis)
-* [Mazda](../wiki/Mazda)
-* [Nissan](../wiki/Nissan)
-* [Subaru](../wiki/Subaru)
-* [Tesla](../wiki/Tesla)
-* [Volkswagen](../wiki/Volkswagen)
+* [شيفروليه / بيوك/ جي إم سي / Cadillac](../wiki/GM)
+* [كرايسلر / جيب / دودج](../wiki/FCA)
+* [هيونداي / كيا / جينيسيس](../wiki/Hyundai-Kia-Genesis)
+* [مازدا](../wiki/Mazda)
+* [نيسان](../wiki/Nissan)
+* [سوبارة](../wiki/Subaru)
+* [تيسلا](../wiki/Tesla)
+* [فولكس فاجن](../wiki/Volkswagen)
 
-### Dashcam Mode Only
-* [Ford](../wiki/Ford)
+### وضع الداش كام فقط
+* [فورد](../wiki/Ford)
 
-# [Development with openpilot](https://github.com/commaai/openpilot/wiki/Development)
+# [التطوير مع أوبن بايلوت](https://github.com/commaai/openpilot/wiki/Development)
