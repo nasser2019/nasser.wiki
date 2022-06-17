@@ -30,4 +30,4 @@ Welcome to the nasser wiki!
 ### وضع الداش كام فقط
 * [فورد](../wiki/Ford)
 
-# [التطوير مع أوبن بايلوت](https://github.com/commaai/openpilot/wiki/Development)
+# [التطوير مع القائد الآلي](https://github.com/commaai/openpilot/wiki/Development)
